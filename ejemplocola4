@@ -1,0 +1,22 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class ejemplocola3 {
+    public static void main (String [] args){
+        Queue<String> tareas= new LinkedList<>();
+
+        tareas.add("guardar archivo");
+        tareas.add("compilar ");
+        tareas.add("ejecutar programa");
+
+        System.out.println("ejecutando tareas:");
+        
+        int conta=1;
+        while (!tareas.isEmpty()){
+            String tarea = tareas.poll();
+            System.out.println(conta + "." + tarea);
+            conta++;
+        }
+        System.out.println("las tareas han sido ejecutadas");
+    }
+}

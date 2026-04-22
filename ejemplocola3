@@ -1,0 +1,20 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class ejemplocola3 {
+    public static void main (String [] args){
+        Queue<String> pedidos = new LinkedList<>();
+
+        pedidos.add("mesa 1: hamburguesa");
+        pedidos.add("mesa 2: pizza");
+        pedidos.add("mesa 3: pasta");
+
+        System.out.println("cantidad de pedidos: " + pedidos.size());
+
+        while (!pedidos.isEmpty()){
+            String pedido = pedidos.poll();
+            System.out.println("cocinando pedido: " + pedido);
+            System.out.println("pedidos faltantes: " + pedidos.size());
+        }
+    }
+}
